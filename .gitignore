@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# Large data (not tracked)
+data/
+*.pkl
+code/temp_sewer_batches/
+code/aggregated_sewer/
+code/lstm_X_*.csv
+
+# OS
+.DS_Store
+Thumbs.db
